@@ -419,6 +419,7 @@ Most of the websites are just for fun and some are very useful for specific purp
 
 ## P : 
 * [https://piccollages.com](https://piccollages.com) : Free browser-based photo collage maker with grid layouts, text and stickers, and PNG/JPG downloads. Basic editing and export work without signup. :free:
+* [https://parkdaypulse.com](https://parkdaypulse.com/) : Live theme park wait times and crowd trend tracker.
 * [http://pointerpointer.com](http://pointerpointer.com/) : It is on there and it's really cool.
 * [http://patatap.com](http://patatap.com/) : Just type some random letters on your keyboard and enjoy the music.
 * [https://panopticlick.eff.org](https://panopticlick.eff.org/) : Panopticlick will analyze how well your browser and add-ons protect you against online tracking techniques.
@@ -463,6 +464,7 @@ Most of the websites are just for fun and some are very useful for specific purp
 
 ## R : 
 * [https://remove-audio.com/tools](https://remove-audio.com/tools) : 30+ free video and audio tools that run in your browser, such as removing background music or vocals with AI, compressing a video and converting to MP4, MP3 or GIF. By default files stay on your device, with no signup and no watermark; an optional Cloud mode with an account takes bigger files. :free:
+* [https://roampeek.com](https://roampeek.com/) : Global live webcams directory for real-time weather and scenic views.
 * [https://refentra.com](https://refentra.com) : Free image tools for resizing, compression, format conversion, photo metadata editing and removal, and combining images into PDF. Image processing stays in your browser; no signup required. :free:
 * [https://reelgrab.ink](https://reelgrab.ink/) : Paste a public Instagram Reel, TikTok, YouTube Short or Facebook Reel link and get an AI transcript, a short summary and the MP3 audio. Free, no signup. Private videos don't work, and YouTube is Shorts only. :free:
 * [https://reactionmetric.com](https://reactionmetric.com/) : Free no-signup browser reaction-time benchmark with five-trial sessions, median/average/best/consistency results, local history, and clear device/browser/input measurement context. :free:
